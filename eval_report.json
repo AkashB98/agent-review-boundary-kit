@@ -1,0 +1,311 @@
+{
+  "catch_rates": {
+    "critical": 0.95,
+    "high": 0.9,
+    "low": 0.8,
+    "medium": 0.85
+  },
+  "financial_weight_per_level": 0.09,
+  "golden_knee": {
+    "defect_escape_rate": 0.425,
+    "review_burden": 0.356667,
+    "threshold": 0.4
+  },
+  "knee": {
+    "defect_escape_rate": 0.425,
+    "defects_caught": 23,
+    "defects_escaped": 17,
+    "distance_to_chord": 0.246,
+    "review_burden": 0.356667,
+    "threshold": 0.4
+  },
+  "low_confidence_weight": 0.1,
+  "note": "Synthetic outputs with planted defects; burden/escape are measured against the planted ground truth. Reviewers use one fixed catch rate per tier; no reviewer-quality modelling, no fatigue, no queueing. No reviewer UI, no queue simulation.",
+  "num_defects": 40,
+  "num_outputs": 300,
+  "seed": 42,
+  "signal_weights": {
+    "external_facing": 0.14,
+    "irreversible": 0.22,
+    "novelty": 0.11,
+    "pii_present": 0.16
+  },
+  "tier_recommendations_at_knee": {
+    "critical": {
+      "action": "review_all",
+      "recommended_threshold": 0.75
+    },
+    "high": {
+      "action": "review_all",
+      "recommended_threshold": 0.5
+    },
+    "low": {
+      "action": "no_routine_review",
+      "recommended_threshold": null
+    },
+    "medium": {
+      "action": "review_at_or_above_threshold",
+      "recommended_threshold": 0.4
+    }
+  },
+  "tier_summary_at_knee": {
+    "critical": {
+      "defect_rate": 0.333333,
+      "defects": 1,
+      "outputs": 3,
+      "review_share": 1.0,
+      "reviewed_at_threshold": 3
+    },
+    "high": {
+      "defect_rate": 0.326531,
+      "defects": 16,
+      "outputs": 49,
+      "review_share": 1.0,
+      "reviewed_at_threshold": 49
+    },
+    "low": {
+      "defect_rate": 0.022222,
+      "defects": 2,
+      "outputs": 90,
+      "review_share": 0.0,
+      "reviewed_at_threshold": 0
+    },
+    "medium": {
+      "defect_rate": 0.132911,
+      "defects": 21,
+      "outputs": 158,
+      "review_share": 0.348101,
+      "reviewed_at_threshold": 55
+    }
+  },
+  "tiers": [
+    {
+      "min_score": 0.0,
+      "name": "low"
+    },
+    {
+      "min_score": 0.25,
+      "name": "medium"
+    },
+    {
+      "min_score": 0.5,
+      "name": "high"
+    },
+    {
+      "min_score": 0.75,
+      "name": "critical"
+    }
+  ],
+  "tradeoff_curve": [
+    {
+      "defect_escape_rate": 0.25,
+      "defects_caught": 30,
+      "defects_escaped": 10,
+      "defects_reviewed": 40,
+      "defects_total": 40,
+      "review_burden": 1.0,
+      "reviewed": 300,
+      "threshold": 0.0
+    },
+    {
+      "defect_escape_rate": 0.25,
+      "defects_caught": 30,
+      "defects_escaped": 10,
+      "defects_reviewed": 40,
+      "defects_total": 40,
+      "review_burden": 0.97,
+      "reviewed": 291,
+      "threshold": 0.05
+    },
+    {
+      "defect_escape_rate": 0.275,
+      "defects_caught": 29,
+      "defects_escaped": 11,
+      "defects_reviewed": 39,
+      "defects_total": 40,
+      "review_burden": 0.933333,
+      "reviewed": 280,
+      "threshold": 0.1
+    },
+    {
+      "defect_escape_rate": 0.275,
+      "defects_caught": 29,
+      "defects_escaped": 11,
+      "defects_reviewed": 39,
+      "defects_total": 40,
+      "review_burden": 0.89,
+      "reviewed": 267,
+      "threshold": 0.15
+    },
+    {
+      "defect_escape_rate": 0.275,
+      "defects_caught": 29,
+      "defects_escaped": 11,
+      "defects_reviewed": 39,
+      "defects_total": 40,
+      "review_burden": 0.786667,
+      "reviewed": 236,
+      "threshold": 0.2
+    },
+    {
+      "defect_escape_rate": 0.275,
+      "defects_caught": 29,
+      "defects_escaped": 11,
+      "defects_reviewed": 38,
+      "defects_total": 40,
+      "review_burden": 0.7,
+      "reviewed": 210,
+      "threshold": 0.25
+    },
+    {
+      "defect_escape_rate": 0.3,
+      "defects_caught": 28,
+      "defects_escaped": 12,
+      "defects_reviewed": 35,
+      "defects_total": 40,
+      "review_burden": 0.61,
+      "reviewed": 183,
+      "threshold": 0.3
+    },
+    {
+      "defect_escape_rate": 0.375,
+      "defects_caught": 25,
+      "defects_escaped": 15,
+      "defects_reviewed": 31,
+      "defects_total": 40,
+      "review_burden": 0.473333,
+      "reviewed": 142,
+      "threshold": 0.35
+    },
+    {
+      "defect_escape_rate": 0.425,
+      "defects_caught": 23,
+      "defects_escaped": 17,
+      "defects_reviewed": 26,
+      "defects_total": 40,
+      "review_burden": 0.356667,
+      "reviewed": 107,
+      "threshold": 0.4
+    },
+    {
+      "defect_escape_rate": 0.55,
+      "defects_caught": 18,
+      "defects_escaped": 22,
+      "defects_reviewed": 19,
+      "defects_total": 40,
+      "review_burden": 0.253333,
+      "reviewed": 76,
+      "threshold": 0.45
+    },
+    {
+      "defect_escape_rate": 0.6,
+      "defects_caught": 16,
+      "defects_escaped": 24,
+      "defects_reviewed": 17,
+      "defects_total": 40,
+      "review_burden": 0.173333,
+      "reviewed": 52,
+      "threshold": 0.5
+    },
+    {
+      "defect_escape_rate": 0.65,
+      "defects_caught": 14,
+      "defects_escaped": 26,
+      "defects_reviewed": 15,
+      "defects_total": 40,
+      "review_burden": 0.14,
+      "reviewed": 42,
+      "threshold": 0.55
+    },
+    {
+      "defect_escape_rate": 0.85,
+      "defects_caught": 6,
+      "defects_escaped": 34,
+      "defects_reviewed": 6,
+      "defects_total": 40,
+      "review_burden": 0.083333,
+      "reviewed": 25,
+      "threshold": 0.6
+    },
+    {
+      "defect_escape_rate": 0.925,
+      "defects_caught": 3,
+      "defects_escaped": 37,
+      "defects_reviewed": 3,
+      "defects_total": 40,
+      "review_burden": 0.05,
+      "reviewed": 15,
+      "threshold": 0.65
+    },
+    {
+      "defect_escape_rate": 0.975,
+      "defects_caught": 1,
+      "defects_escaped": 39,
+      "defects_reviewed": 1,
+      "defects_total": 40,
+      "review_burden": 0.02,
+      "reviewed": 6,
+      "threshold": 0.7
+    },
+    {
+      "defect_escape_rate": 0.975,
+      "defects_caught": 1,
+      "defects_escaped": 39,
+      "defects_reviewed": 1,
+      "defects_total": 40,
+      "review_burden": 0.01,
+      "reviewed": 3,
+      "threshold": 0.75
+    },
+    {
+      "defect_escape_rate": 1.0,
+      "defects_caught": 0,
+      "defects_escaped": 40,
+      "defects_reviewed": 0,
+      "defects_total": 40,
+      "review_burden": 0.0,
+      "reviewed": 0,
+      "threshold": 0.8
+    },
+    {
+      "defect_escape_rate": 1.0,
+      "defects_caught": 0,
+      "defects_escaped": 40,
+      "defects_reviewed": 0,
+      "defects_total": 40,
+      "review_burden": 0.0,
+      "reviewed": 0,
+      "threshold": 0.85
+    },
+    {
+      "defect_escape_rate": 1.0,
+      "defects_caught": 0,
+      "defects_escaped": 40,
+      "defects_reviewed": 0,
+      "defects_total": 40,
+      "review_burden": 0.0,
+      "reviewed": 0,
+      "threshold": 0.9
+    },
+    {
+      "defect_escape_rate": 1.0,
+      "defects_caught": 0,
+      "defects_escaped": 40,
+      "defects_reviewed": 0,
+      "defects_total": 40,
+      "review_burden": 0.0,
+      "reviewed": 0,
+      "threshold": 0.95
+    },
+    {
+      "defect_escape_rate": 1.0,
+      "defects_caught": 0,
+      "defects_escaped": 40,
+      "defects_reviewed": 0,
+      "defects_total": 40,
+      "review_burden": 0.0,
+      "reviewed": 0,
+      "threshold": 1.0
+    }
+  ]
+}
